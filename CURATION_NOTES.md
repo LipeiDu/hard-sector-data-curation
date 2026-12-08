@@ -110,8 +110,10 @@ Layout differences from the other records:
   v3 Table 3, v4/Psi4 Table 4. The config selects the column with `index` 1-6 per centrality.
 - ATLAS ins1093733 Tables 46-53 (0-5% to 60-70%) hold v2-v6 as columns 1-5; the config uses `index` n - 1.
 - ATLAS ins925720: Tables 1-8 are |eta| < 1, 9-16 are 1 < |eta| < 2, 17-24 are 2 < |eta| < 2.5 (0-10% to 70-80%).
-- CMS ins1107659 gives pT as central values without bin edges (as the 5.02 TeV CMS record does), so the
-  analysis keeps these blocks off until edges are set. v2{EP} Tables 1-12, v2{4} Tables 25-34.
+- CMS ins1107659 gives each bin's mean pT, without bin edges (as the 5.02 TeV CMS record ins1511868 does).
+  v2{EP} Tables 1-12, v2{4} Tables 25-34. The analysis configs set inferred edges (`bins`), not confirmed by
+  CMS: 2.76 TeV 5-6-8-10-12-16-22 GeV, 5.02 TeV 5-6-7-8-10-12-14-20-26-35-45-60-80-100 GeV. Each point is
+  the mean of a pT^-5 spectrum over its bin to within the 0.1 GeV rounding. The tables here are unchanged.
 - None of the four records has a pp or peripheral reference table.
 
 ### 5.02 TeV ATLAS v3/v4 event plane (2026-12-07)
