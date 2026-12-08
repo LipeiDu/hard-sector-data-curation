@@ -4232,6 +4232,35 @@
     Table 20: data20.yaml
     Table 21: data21.yaml
     Table 22: data22.yaml
+# v3_sp_cms reuses v2_sp_cms's record (ins1511868 holds v2{SP}, v3{SP} and v2{4});
+# the config selects the v3{SP} Tables 8-13.
+5020/hadron_correlation/v3_sp_cms:
+- directory: 5020/hadron_correlation/v2_sp_cms/HEPData-ins1511868-v1-yaml
+  inspire_hep_id: 1511868
+  version: 1
+  tables_to_filenames:
+    Table 1: data1.yaml
+    Table 2: data2.yaml
+    Table 3: data3.yaml
+    Table 4: data4.yaml
+    Table 5: data5.yaml
+    Table 6: data6.yaml
+    Table 7: data7.yaml
+    Table 8: data8.yaml
+    Table 9: data9.yaml
+    Table 10: data10.yaml
+    Table 11: data11.yaml
+    Table 12: data12.yaml
+    Table 13: data13.yaml
+    Table 14: data14.yaml
+    Table 15: data15.yaml
+    Table 16: data16.yaml
+    Table 17: data17.yaml
+    Table 18: data18.yaml
+    Table 19: data19.yaml
+    Table 20: data20.yaml
+    Table 21: data21.yaml
+    Table 22: data22.yaml
 5020/hadron_trigger_chjet/IAA_pt_alice:
 - directory: 5020/hadron_trigger_chjet/IAA_pt_alice/HEPData-ins2693336-v1-yaml
   inspire_hep_id: 2693336
@@ -6735,6 +6764,104 @@
     Table 90: Table90.yaml
     Table 91: Table91.yaml
     Table 92: Table92.yaml
+# v2_two_particle_cumulants_cms: the same record; v2{2} is Tables 13-24.
+2760/hadron_correlation/v2_two_particle_cumulants_cms:
+- directory: 2760/hadron_correlation/v2_ep_cms/HEPData-ins1107659-v1-yaml
+  inspire_hep_id: 1107659
+  version: 1
+  tables_to_filenames:
+    Table 1: Table1.yaml
+    Table 2: Table2.yaml
+    Table 3: Table3.yaml
+    Table 4: Table4.yaml
+    Table 5: Table5.yaml
+    Table 6: Table6.yaml
+    Table 7: Table7.yaml
+    Table 8: Table8.yaml
+    Table 9: Table9.yaml
+    Table 10: Table10.yaml
+    Table 11: Table11.yaml
+    Table 12: Table12.yaml
+    Table 13: Table13.yaml
+    Table 14: Table14.yaml
+    Table 15: Table15.yaml
+    Table 16: Table16.yaml
+    Table 17: Table17.yaml
+    Table 18: Table18.yaml
+    Table 19: Table19.yaml
+    Table 20: Table20.yaml
+    Table 21: Table21.yaml
+    Table 22: Table22.yaml
+    Table 23: Table23.yaml
+    Table 24: Table24.yaml
+    Table 25: Table25.yaml
+    Table 26: Table26.yaml
+    Table 27: Table27.yaml
+    Table 28: Table28.yaml
+    Table 29: Table29.yaml
+    Table 30: Table30.yaml
+    Table 31: Table31.yaml
+    Table 32: Table32.yaml
+    Table 33: Table33.yaml
+    Table 34: Table34.yaml
+    Table 35: Table35.yaml
+    Table 36: Table36.yaml
+    Table 37: Table37.yaml
+    Table 38: Table38.yaml
+    Table 39: Table39.yaml
+    Table 40: Table40.yaml
+    Table 41: Table41.yaml
+    Table 42: Table42.yaml
+    Table 43: Table43.yaml
+    Table 44: Table44.yaml
+    Table 45: Table45.yaml
+    Table 46: Table46.yaml
+    Table 47: Table47.yaml
+    Table 48: Table48.yaml
+    Table 49: Table49.yaml
+    Table 50: Table50.yaml
+    Table 51: Table51.yaml
+    Table 52: Table52.yaml
+    Table 53: Table53.yaml
+    Table 54: Table54.yaml
+    Table 55: Table55.yaml
+    Table 56: Table56.yaml
+    Table 57: Table57.yaml
+    Table 58: Table58.yaml
+    Table 59: Table59.yaml
+    Table 60: Table60.yaml
+    Table 61: Table61.yaml
+    Table 62: Table62.yaml
+    Table 63: Table63.yaml
+    Table 64: Table64.yaml
+    Table 65: Table65.yaml
+    Table 66: Table66.yaml
+    Table 67: Table67.yaml
+    Table 68: Table68.yaml
+    Table 69: Table69.yaml
+    Table 70: Table70.yaml
+    Table 71: Table71.yaml
+    Table 72: Table72.yaml
+    Table 73: Table73.yaml
+    Table 74: Table74.yaml
+    Table 75: Table75.yaml
+    Table 76: Table76.yaml
+    Table 77: Table77.yaml
+    Table 78: Table78.yaml
+    Table 79: Table79.yaml
+    Table 80: Table80.yaml
+    Table 81: Table81.yaml
+    Table 82: Table82.yaml
+    Table 83: Table83.yaml
+    Table 84: Table84.yaml
+    Table 85: Table85.yaml
+    Table 86: Table86.yaml
+    Table 87: Table87.yaml
+    Table 88: Table88.yaml
+    Table 89: Table89.yaml
+    Table 90: Table90.yaml
+    Table 91: Table91.yaml
+    Table 92: Table92.yaml
 # ATLAS PRC 86 (2012) 014907: vn{EP, full FCal} Tables 46-53, harmonics n = 2-6 as columns (index 1-5).
 2760/hadron_correlation/v2_ep_atlas:
 - directory: 2760/hadron_correlation/v2_ep_atlas/HEPData-ins1093733-v1-yaml
@@ -8528,6 +8655,17 @@
     Figure 2b-2b: ppg110fig2b2b.yaml
 # STAR PRL 93 (2004) 252301: charged v2{2}, v2{4} at 20-60% (Figure 2, columns 1 and 2).
 200/hadron_correlation/v2_four_particle_cumulants_star:
+- directory: 200/hadron_correlation/v2_four_particle_cumulants_star/HEPData-ins654226-v1-yaml
+  inspire_hep_id: 654226
+  version: 1
+  tables_to_filenames:
+    Figure 1: fig1.yaml
+    Figure 2: fig2.yaml
+    Figure 3_1: fig3_1.yaml
+    Figure 3_2: fig3_2.yaml
+    Figure 4: fig4.yaml
+# v2_two_particle_cumulants_star: the same record; v2{2} is Figure 2, column 1.
+200/hadron_correlation/v2_two_particle_cumulants_star:
 - directory: 200/hadron_correlation/v2_four_particle_cumulants_star/HEPData-ins654226-v1-yaml
   inspire_hep_id: 654226
   version: 1
